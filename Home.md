@@ -1,6 +1,6 @@
 # Vim commandline editor short tutorial
 ### Contents
-1. Search pattern 
+1. [Move Cursor in Text](Move-cursor-in-text) 
 2. dsfasdfas
 3. dsfasdf
 
