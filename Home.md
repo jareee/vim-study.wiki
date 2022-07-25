@@ -1,6 +1,9 @@
 # Vim commandline editor short tutorial
 
-<h1>Vim tips</h1>
+1. dfasd
+2. dsfasdfas
+3. dsfasdf
+
 *Commands in command line (not in editing mode)*
 
 
