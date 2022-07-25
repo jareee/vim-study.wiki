@@ -1,29 +1,27 @@
 ### Jupt to frist character in line
 ` 0 `
 
-Jupt to first character in screen line
+### Jupt to first character in screen line
 ` g$ `
 
-
-**Jupt to last character in line**\
+### Jupt to last character in line
 ` $ `
 
-**Jupt to last character in screen line**\
+### Jupt to last character in screen line
 ` g$ `
 
+### Jump to line N
+`g N`\
+`g 16`
 
-**Jump to line N**\
-g N
-g 16
-
-**Jump to start**
-` g
+### Jump to start
+`g`
 or
-G `
+`G`
  
-**Jump to typed character (in example "o")**\
-` f"*character*" \
-fo `
+### Jump to typed character (in example "o")
+`f+character`\
+in example `fo`
   
 **jump words forward**
  
