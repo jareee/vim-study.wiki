@@ -1,4 +1,4 @@
-# Vim commandline editor short tutorial
+# Vim short tutorial
 ## Contents
 ### [Move Cursor in Text](Move-cursor-in-text) 
 ### [Search pattern](Search-pattern)
