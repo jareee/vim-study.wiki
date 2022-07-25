@@ -1,6 +1,4 @@
-<h2>Move cursor in text</h2>
-
-**Jupt to frist character in line**\
+### Jupt to frist character in line
 ` 0 `
 
 **Jupt to first character in screen line**\
