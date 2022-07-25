@@ -1,6 +1,6 @@
 # Vim commandline editor short tutorial
-
-1. dfasd
+### Contents
+1. Search pattern 
 2. dsfasdfas
 3. dsfasdf
 
