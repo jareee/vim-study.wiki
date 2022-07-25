@@ -1,8 +1,8 @@
 # Vim commandline editor short tutorial
-### Contents
-1. [Move Cursor in Text](Move-cursor-in-text) 
-2. dsfasdfas
-3. dsfasdf
+## Contents
+### [Move Cursor in Text](Move-cursor-in-text) 
+### dsfasdfas
+### dsfasdf
 
 *Commands in command line (not in editing mode)*
 
