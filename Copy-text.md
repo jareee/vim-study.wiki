@@ -1,5 +1,5 @@
 ### Copy whole chapter
 `yy`
 
-### paste copyed content
+### Paste copyed content
 `p` 
