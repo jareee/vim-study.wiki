@@ -23,28 +23,20 @@ or
 `f+character`\
 in example `fo`
   
-**jump words forward**
+### Jump words forward
+`w`
  
- w
+### Jump word backwars
+`b`
  
- **Jump word backwars**
+### Jump sentence forward
+`)`
  
- b
+### Jump sentence backward
+`(`
  
- **Jump sentence forward**
+### Jump paragrapchs forward**
+`}`
  
- )
- 
- 
- **Jump sentence backward**
- 
- (
- 
- **Jump paragrapchs forward**
- 
- }
- 
- **Jump paragraphs backward**
- 
- {
- 
+### Jump paragraphs backward**
+`{`
