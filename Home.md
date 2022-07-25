@@ -2,7 +2,7 @@
 ## Contents
 ### [Move Cursor in Text](Move-cursor-in-text) 
 ### [Search pattern](Search-pattern)
-### dsfasdf
+### [Copy text](Copy-text)
 
 *Commands in command line (not in editing mode)*
 
