@@ -1,7 +1,7 @@
 ### Jupt to frist character in line
 ` 0 `
 
-**Jupt to first character in screen line**\
+Jupt to first character in screen line
 ` g$ `
 
 
