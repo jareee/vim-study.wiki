@@ -1,4 +1,3 @@
-Welcome to the vim-study wiki!
 # Vim commandline editor short tutorial
 
 <h1>Vim tips</h1>
